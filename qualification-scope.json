@@ -1,0 +1,14 @@
+{
+  "archive": "https://github.com/mali5820k/clyth-native-service-tools/releases/download/v0.1.0/clyth-native-service-tools-0.1.0-x86_64-linux-musl.tar.gz",
+  "archiveContainsSources": true,
+  "compiler": "1.0.0",
+  "id": "native-service-tools",
+  "installMethod": "manual tar extraction",
+  "repository": "https://github.com/mali5820k/clyth-native-service-tools",
+  "repositoryName": "clyth-native-service-tools",
+  "scope": "Frozen Linux HTTP worker, serial helper, native HTTPS example, and OpenSSL RSA signing fallback; source and original notices included.",
+  "sha256": "e2632284648feaf7100887a019a60611dc87170cd8da10f1083549aef68c2b1f",
+  "status": "experimental",
+  "target": "x86_64-linux-musl",
+  "version": "0.1.0"
+}

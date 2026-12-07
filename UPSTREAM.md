@@ -1,0 +1,1 @@
+The full release includes the pinned OpenSSL source for offline builds. For a source checkout, restore the exact original archive listed under source/third-party/h2o-bench/ in manifest.json from that release. The source/ExternalLicenses.json OpenSSL record includes the upstream download URL, complete license and SHA-256 pin.
